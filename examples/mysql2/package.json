@@ -11,12 +11,12 @@
     "db:setup": "docker compose exec mysql mysql -uroot -ptest test_db < schema.sql"
   },
   "dependencies": {
-    "mysql2": "^3.11.0"
+    "mysql2": "^3.19.1"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "@typescript-eslint/parser": "^8.55.0",
-    "eslint": "^9.0.0",
+    "@types/node": "^22.19.15",
+    "@typescript-eslint/parser": "^8.57.0",
+    "eslint": "^9.39.4",
     "eslint-plugin-sql-typing": "workspace:*",
     "typescript": "^5.0.0"
   }

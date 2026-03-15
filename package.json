@@ -51,24 +51,24 @@
     "test:e2e": "./scripts/e2e.sh"
   },
   "dependencies": {
-    "mariadb": "^3.4.5",
+    "mariadb": "^3.5.2",
     "node-sql-parser": "^5.4.0",
     "synckit": "^0.11.12"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.2",
-    "@types/node": "^24.10.13",
-    "@typescript-eslint/parser": "^8.55.0",
-    "@typescript-eslint/rule-tester": "^8.55.0",
-    "@typescript-eslint/utils": "^8.55.0",
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^22.19.15",
+    "@typescript-eslint/parser": "^8.57.0",
+    "@typescript-eslint/rule-tester": "^8.57.0",
+    "@typescript-eslint/utils": "^8.57.0",
     "@typescript/native-preview": "7.0.0-dev.20260212.1",
-    "eslint": "^9.39.2",
+    "eslint": "^9.39.4",
     "eslint-plugin-import": "^2.32.0",
-    "oxfmt": "^0.32.0",
+    "oxfmt": "^0.40.0",
     "tsdown": "^0.20.3",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.55.0",
-    "vitest": "^4.0.18"
+    "typescript-eslint": "^8.57.0",
+    "vitest": "^4.1.0"
   },
   "peerDependencies": {
     "eslint": "^8.57.0 || ^9.0.0",
